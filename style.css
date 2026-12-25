@@ -378,3 +378,17 @@ html.is-app .appinst,html.is-app .appinst-help{display:none!important}
 .wt-l{white-space:nowrap}
 html.lang-en .wt-btn{letter-spacing:.06em;gap:10px}
 @media(max-width:360px){.wt-btn{gap:8px;padding:12px 14px;font-size:14px}.wt-k{display:none}}
+
+/* ---------- 타이틀 필름 (히어로 아래, EXORCISM 위) ---------- */
+.titlefilm{position:relative}
+.titlefilm-in{max-width:1120px;margin:0 auto;padding:clamp(36px,6vw,72px) var(--pad) clamp(10px,2vw,22px)}
+.tf-label{margin-bottom:16px}
+.tf-label .tf-time{order:2;margin-left:auto;letter-spacing:.2em;font-size:10.5px}
+.tf-label:after{order:1}
+.tf-films{padding:0;display:block}
+.titlefilm .frame{transition:border-color .5s,box-shadow .5s}
+.titlefilm .frame:hover,.titlefilm .frame:focus-visible{border-color:rgba(224,50,60,.7)}
+.titlefilm .vcard .pthumb{transition:transform 1.2s cubic-bezier(.2,.7,.2,1),filter .6s;filter:brightness(.92)}
+.titlefilm .vcard:hover .pthumb,.titlefilm .vcard:focus-visible .pthumb{transform:scale(1.025);filter:brightness(1)}
+.titlefilm .vcard .pthumb{object-fit:cover}
+@media(max-width:640px){.titlefilm .vcard .play{width:52px;height:52px}.titlefilm .vcard .play:after{left:21px;top:16px;border-width:9px 0 9px 14px}}

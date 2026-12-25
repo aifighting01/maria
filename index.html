@@ -24,7 +24,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="https://aifighting01.github.io/maria/icons/icon-192.png">
 <script>/* 앱 설치(PWA) 매니페스트: freehtmlhost 는 새 파일을 잘 서빙하지 않아 인라인 data: URL 로 생성. start_url/scope 는 현재 사이트 경로(같은 출처, /ai-fighting-maria/) */
 (function(){try{var d=location.pathname.replace(/[^\/]*$/,""),b=location.origin+d,I="https://aifighting01.github.io/maria/icons/",m={id:d,name:"MARIA",short_name:"MARIA",description:"Devil Hunter MARIA",lang:"ko",dir:"ltr",start_url:b,scope:b,display:"standalone",orientation:"portrait",background_color:"#070506",theme_color:"#070506",icons:[{src:I+"icon-192.png",sizes:"192x192",type:"image/png",purpose:"any"},{src:I+"icon-512.png",sizes:"512x512",type:"image/png",purpose:"any"},{src:I+"icon-maskable-512.png",sizes:"512x512",type:"image/png",purpose:"maskable"}]},l=document.createElement("link");l.rel="manifest";l.href="data:application/manifest+json;charset=utf-8,"+encodeURIComponent(JSON.stringify(m));document.head.appendChild(l);}catch(e){}})();</script>
-<link rel="stylesheet" href="style.css?v=8afc7151cc">
+<link rel="stylesheet" href="style.css?v=d5099b4af5">
 <script>(function(){try{var q=(location.search.match(/[?&]lang=(en|ko)\b/)||[])[1],l=q||localStorage.getItem("maria-lang");if(l==="en"){document.documentElement.className+=" lang-en";document.documentElement.lang="en";}}catch(e){}})();</script>
 </head>
 <body>
@@ -51,6 +51,16 @@
         <p class="ah-ios"><span class="i18n-ko">Safari 하단의 공유 버튼 <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4"/><path d="M6 11H5v10h14V11h-1"/></svg> → <b>홈 화면에 추가</b>를 누르면 앱처럼 열려요.</span><span class="i18n-en">Tap the Share button <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4"/><path d="M6 11H5v10h14V11h-1"/></svg> in Safari → <b>Add to Home Screen</b> to open it like an app.</span></p>
         <p class="ah-and"><span class="i18n-ko">브라우저 메뉴 <b>⋮</b> → <b>홈 화면에 추가</b>(또는 <b>앱 설치</b>)를 누르면 앱처럼 열려요.</span><span class="i18n-en">Open the browser menu <b>⋮</b> → <b>Add to Home screen</b> (or <b>Install app</b>) to open it like an app.</span></p>
         <p class="ah-iab"><span class="i18n-ko">앱 안의 브라우저에서는 설치할 수 없어요. 오른쪽 위 메뉴에서 <b>Safari</b>(아이폰) 또는 <b>Chrome</b>(안드로이드)으로 연 뒤 다시 눌러 주세요.</span><span class="i18n-en">In-app browsers can't install sites. Open this page in <b>Safari</b> (iPhone) or <b>Chrome</b> (Android) from the menu, then try again.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TITLE FILM -->
+  <section class="titlefilm" id="title-film" aria-label="타이틀 필름" data-en-aria-label="Title film">
+    <div class="titlefilm-in">
+      <p class="sec-label tf-label"><span class="i18n-ko">TITLE FILM · 복수의 칼날</span><span class="i18n-en">TITLE FILM · Blade of Vengeance</span><span class="tf-time">0:30</span></p>
+      <div class="films tf-films" data-label="TITLE FILM">
+        <div class="frame vcard rv" role="button" tabindex="0" data-act="play" data-id="title" data-src="https://aifighting01.github.io/maria/videos/title.mp4" data-i="0" data-title="Devil Hunter MARIA — TITLE FILM" aria-label="타이틀 필름 · 복수의 칼날 재생" data-en-aria-label="Play title film · Blade of Vengeance"><img class="pthumb" src="assets/poster/title.webp" alt="" width="960" height="540" decoding="async"><span class="pshade"></span><span class="play" aria-hidden="true"></span></div>
       </div>
     </div>
   </section>
@@ -82,6 +92,6 @@
   <button type="button" class="lb-nav lb-next" aria-label="다음 이미지" data-en-aria-label="Next image">›</button>
 </div>
 <audio id="maria-bgm" src="https://aifighting01.github.io/maria/audio/bgm.mp3" loop preload="metadata" playsinline webkit-playsinline controlslist="nodownload"></audio>
-<script src="script.js?v=8afc7151cc"></script>
+<script src="script.js?v=d5099b4af5"></script>
 </body>
 </html>
